@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parth Jahagirdar portfolio</title>
+<meta name="claude:search" content="An interactive portfolio for an industrial engineer, laid out like a colourful project schedule. Visitors click bars on a Gantt-style career timeline to read each role, filter measured results by employer, pick skills to see where they were used, and browse featured process-improvement projects. Commanding near-black hero with a large white headline with a colour for each employer carried through the page.">
+<meta name="description" content="Parth Jahagirdar, industrial engineer and Process Improvement Analyst. Interactive portfolio: career timeline, measured results, projects and skills.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Parth Jahagirdar | Industrial Engineer Portfolio">
+<meta property="og:description" content="Analyze. Learn. Optimize. Career timeline, measured results and process-improvement projects.">
+<meta property="og:url" content="https://valonquar57.github.io/">
+<meta property="og:image" content="https://valonquar57.github.io/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="photo.jpg">
+<link rel="preload" as="image" href="photo.jpg">
+<link rel="artifact-thumbnail" href="thumb.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE a confident professional portfolio, shared on LinkedIn and sent with applications
+   IDEA a planner's schedule board in full colour: each employer is a colour-coded work stream
+   PICTURE the Gantt of roles and degrees on a white board overlapping a near-black hero
+   COLOUR cobalt #0b5d80 field, deep ink #0c2430, employer colours orange, teal, magenta, sun
+   TYPE Archivo 800 display + Inter text
+   LAYOUT name and pitch across the blue band, board overlapping its bottom edge; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#f5f7f8,#081419);--card:light-dark(#ffffff,#10232b);--ink:light-dark(#0c2430,#eef5f7);--mute:light-dark(#4f6670,#a7bcc4);--rule:light-dark(#dfe6e9,#22404b);--cob:#0b5d80;--deep:#0e1116;--o:#ff5a1f;--t:#00b3a4;--m:#e5337a;--s:#f5b700;--edu:light-dark(#0c2430,#c4dbe2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-family:Archivo,Inter,sans-serif;line-height:1.05;letter-spacing:-.02em;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,44px)}
+a{color:inherit}
+.band{padding-block:clamp(40px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.lede{color:var(--mute);max-width:62ch;margin:12px 0 0;font-size:17px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--s);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;border-bottom:1px solid #23272e}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;padding:12px max(5vw,16px)}
+.mono{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:9px;background:var(--o);color:#fff;font:800 15px Archivo,sans-serif;margin-right:10px}
+nav b{font:700 17px Archivo,sans-serif;margin-right:auto;display:flex;align-items:center}
+nav a{text-decoration:none;color:#aab1bb;font-size:15px;font-weight:500;padding:6px 0}
+nav a:hover{color:#fff}
+nav .cta{background:#fff;color:#0e1116;padding:8px 16px;border-radius:99px;font-weight:600}
+@media(max-width:640px){nav .links{display:none}}
+</style>
+<nav><div class="wrap"><b><span class="mono">PJ</span>Parth Jahagirdar</b><a class="links" href="#career">Career</a><a class="links" href="#impact">Impact</a><a class="links" href="#projects">Projects</a><a class="links" href="#skills">Skills</a><a class="cta" href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding-bottom:150px;position:relative;overflow:hidden}
+
+.top{position:relative;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px 56px;align-items:end}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#1a1e24;border:1px solid #2c313a;color:#d5dae1;border-radius:99px;padding:6px 14px;font-size:14px;font-weight:500;margin-bottom:20px}
+.pill i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+.top h1{font-size:clamp(52px,7.4vw,96px);font-weight:800;letter-spacing:-.035em;line-height:.98}
+.top h1 em{font-style:normal;color:var(--o)}
+.top p{color:#b4bbc5;font-size:18px;max-width:56ch;margin:18px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btns a{text-decoration:none;font-weight:600;padding:13px 22px;border-radius:99px;min-height:48px;display:inline-flex;align-items:center}
+.btns .p{background:var(--o);color:#fff}
+.btns .g{border:2px solid #fff;color:#fff}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.figs div{background:#161a20;border:1px solid #262b33;border-top:3px solid var(--o);border-radius:14px;padding:16px 14px}
+.figs strong{display:block;font:800 clamp(26px,3vw,38px) Archivo,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.figs strong{color:#fff}.figs div:nth-child(2){border-top-color:var(--t)}.figs div:nth-child(3){border-top-color:var(--m)}
+.figs span{font-size:14px;color:#9aa2ad;line-height:1.3;display:block;margin-top:4px}
+.side{display:grid;gap:22px;justify-items:center}
+.ph{width:clamp(180px,22vw,260px);aspect-ratio:1;height:auto;border-radius:50%;object-fit:cover;border:6px solid #fff;box-shadow:0 0 0 5px var(--o),0 30px 60px -20px rgba(0,0,0,.7)}
+.side .figs{width:100%}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}.side{display:contents}.ph{order:-1;width:128px;border-width:4px;box-shadow:0 0 0 3px var(--o)}}
+</style>
+<header class="band hero" id="top"><div class="wrap top">
+  <div>
+    <span class="pill"><i></i>Open to industrial engineering and operations roles</span>
+    <h1>Analyze. Learn. <em>Optimize.</em></h1>
+    <p>Industrial engineer and Process Improvement Analyst at the University of Missouri Research Reactor (MURR). Lean and Six Sigma on the floor, with Excel/VBA, Python and ERP data behind it.</p>
+    <div class="btns"><a class="p" href="#contact">Get in touch</a><a class="g" href="#projects">See projects</a></div>
+  </div>
+  <div class="side">
+  <img class="ph" src="photo.jpg" alt="Portrait of Parth Jahagirdar" width="640" height="640">
+  <div class="figs" aria-label="Career figures">
+    <div><strong>2,000+</strong><span>assets managed in Maximo</span></div>
+    <div><strong>4</strong><span>employers in 2 countries</span></div>
+    <div><strong>3.8</strong><span>M.S. GPA, Mizzou</span></div>
+  </div>
+  </div>
+</div></header>
+
+<style>
+.boardw{margin-top:-120px;position:relative;padding-top:0}
+.board{background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:22px 22px 14px;box-shadow:0 20px 50px -20px rgba(12,36,48,.35)}
+.bhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:baseline;margin-bottom:8px}
+.bhead h2{font-size:24px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px}
+.gantt{position:relative}
+.axis{margin-left:var(--lab);height:28px;position:relative;font:600 13px Inter,sans-serif;color:var(--mute)}
+.axis span{position:absolute;top:4px;transform:translateX(-50%)}
+.row{display:grid;grid-template-columns:var(--lab) minmax(0,1fr);align-items:center;min-height:50px;border-top:1px solid var(--rule)}
+.row .nm{font-size:14px;font-weight:600;line-height:1.25;padding-right:12px}
+.row .nm small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+.lane{position:relative;height:50px;background:repeating-linear-gradient(90deg,transparent 0 calc(var(--yw) - 1px),var(--rule) calc(var(--yw) - 1px) var(--yw))}
+.bar{position:absolute;top:9px;height:32px;border:0;border-radius:8px;background:var(--c);color:#fff;font-size:13px;font-weight:600;text-align:left;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:transform .15s,box-shadow .15s;opacity:.55}
+.bar.edu{background:transparent;color:var(--ink);border:2px dashed var(--edu);opacity:.7}
+.bar:hover{transform:translateY(-2px);opacity:1}
+.bar[aria-pressed=true]{opacity:1;box-shadow:0 8px 20px -6px var(--c),0 0 0 3px var(--card),0 0 0 5px var(--c)}
+.bar.edu[aria-pressed=true]{background:var(--edu);color:var(--card);border-style:solid}
+.today{position:absolute;top:0;bottom:0;width:0;border-left:2px solid var(--o);pointer-events:none}
+.today b{position:absolute;bottom:4px;left:6px;font:700 12px Inter,sans-serif;color:#fff;background:var(--o);padding:1px 7px;border-radius:99px;white-space:nowrap}
+.hint{font-size:13px;color:var(--mute);margin:10px 0 0}
+.detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:20px 44px;margin-top:22px;background:var(--card);border-radius:18px;padding:26px;border-top:6px solid var(--c)}
+.detail h3{font-size:clamp(24px,2.6vw,32px)}
+.detail .org{color:var(--c);font-weight:700;margin:10px 0 0}
+.detail .meta{color:var(--mute);margin:2px 0 0;font-size:15px}
+.detail ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.detail li{padding-left:22px;position:relative}
+.detail li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--c)}
+.detail li b{color:var(--c);font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{font-size:13px;font-weight:500;border-radius:99px;padding:4px 11px;background:color-mix(in srgb,var(--c,var(--cob)) 14%,var(--card));color:var(--ink)}
+@media(max-width:700px){.gantt{--lab:0px!important}.row{grid-template-columns:minmax(0,1fr)}.row .nm{padding:8px 0 0}.axis{margin-left:0}.detail{grid-template-columns:minmax(0,1fr);padding:20px}}
+</style>
+<section class="band boardw" id="career"><div class="wrap">
+  <div class="board">
+    <div class="bhead"><h2>Career schedule, 2017 to today</h2><div class="legend" id="legend"></div></div>
+    <div class="gantt" id="gantt" style="--lab:230px"></div>
+    <p class="hint">Select a bar to open that role or degree. Arrow keys move between them.</p>
+  </div>
+  <div class="detail" id="detail" aria-live="polite"></div>
+</div></section>
+
+<style>
+.impact{background:var(--deep);color:#fff;border-top:1px solid #23272e}
+.impact .lede{color:#b4bbc5}
+.ihead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{background:transparent;border:1.5px solid #343a44;color:#fff;border-radius:99px;padding:8px 15px;min-height:42px;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:8px}
+.seg button i{width:9px;height:9px;border-radius:50%;background:var(--c,#fff)}
+.seg button[aria-pressed=true]{background:#fff;color:var(--deep);border-color:#fff}
+.bars{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 40px}
+.br{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.3fr) 4.2em;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid #23272e}
+.br .t{font-size:15px;line-height:1.3}
+.br .t small{display:block;font-size:13px;color:#9aa2ad}
+.br .m{height:12px;background:#1c2027;border-radius:99px;overflow:hidden}
+.br .m i{display:block;height:100%;background:var(--c);border-radius:99px;transition:width .5s}
+.br .v{font:800 21px Archivo,sans-serif;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--c)}
+@media(max-width:900px){.bars{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.br{grid-template-columns:minmax(0,1fr) 4em}.br .m{grid-column:1/-1;grid-row:2}}
+</style>
+<section class="band impact" id="impact"><div class="wrap">
+  <div class="ihead">
+    <div><h2>Measured results</h2><p class="lede">Sixteen improvements I delivered, each colour-coded to the employer where it happened.</p></div>
+    <div class="seg" id="seg" role="group" aria-label="Filter results by employer"></div>
+  </div>
+  <div class="bars" id="bars"></div>
+</div></section>
+
+<style>
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
+.pc{background:var(--card);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px -18px rgba(12,36,48,.4)}
+.pc .art{background:var(--c);padding:18px 18px 0;display:flex;align-items:flex-end}
+.pc svg{width:100%;height:auto;display:block;border-radius:10px 10px 0 0;background:#fff}
+.pc .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.pc .k{font-size:13px;font-weight:600;color:var(--c)}
+.pc h3{font-size:23px}
+.pc p{margin:0;color:var(--mute);font-size:15px}
+.pc ul{margin:0;padding-left:18px;font-size:15px}
+.pc li{margin-bottom:4px}
+.pc .tags{margin-top:auto}
+@media(max-width:980px){.pgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:640px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects"><div class="wrap">
+  <h2>Featured projects</h2>
+  <p class="lede">Tools I designed and built to fix real planning problems, from the reactor floor to the warehouse.</p>
+  <div class="pgrid">
+    <article class="pc" style="--c:var(--o)">
+      <div class="art"><svg viewBox="0 0 300 130" aria-hidden="true"><g font-family="Inter,sans-serif" font-size="9" font-weight="600" fill="#7f959e"><text x="14" y="20">Mon</text><text x="72" y="20">Tue</text><text x="130" y="20">Wed</text><text x="188" y="20">Thu</text><text x="246" y="20">Fri</text></g><g fill="#e3eaed"><rect x="14" y="30" width="106" height="18" rx="5"/><rect x="188" y="30" width="98" height="18" rx="5"/><rect x="72" y="56" width="150" height="18" rx="5"/><rect x="14" y="82" width="58" height="18" rx="5"/><rect x="246" y="82" width="40" height="18" rx="5"/></g><rect x="125" y="26" width="58" height="80" rx="7" fill="#ff5a1f" fill-opacity=".12" stroke="#ff5a1f" stroke-width="2"/><rect x="129" y="108" width="50" height="16" rx="8" fill="#ff5a1f"/><text x="154" y="119" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter,sans-serif">best slot</text></svg></div>
+      <div class="body"><span class="k">MURR · Scheduling tool</span><h3>MURR Outage Planner</h3>
+      <p>Finds an outage window from the systems that need maintenance.</p>
+      <ul><li>Built first as a Python/Streamlit app backed by an outage workbook</li><li>Rebuilding it in Excel with VBA so the whole team can use it on site</li><li>Returns the least-disruptive slot, and how disruptive, when no clean one exists</li></ul>
+      <div class="tags"><span>Python</span><span>Streamlit</span><span>Excel VBA</span><span>Scheduling</span></div></div>
+    </article>
+    <article class="pc" style="--c:var(--cob)">
+      <div class="art"><svg viewBox="0 0 300 130" aria-hidden="true"><g font-family="Inter,sans-serif" font-size="9" font-weight="600" fill="#7f959e"><text x="14" y="20">Planned</text><text x="86" y="20">T+1</text><text x="158" y="20">Awaiting</text><text x="230" y="20">Complete</text></g><g fill="#e3eaed"><rect x="14" y="28" width="60" height="16" rx="4"/><rect x="14" y="48" width="60" height="16" rx="4"/><rect x="14" y="68" width="60" height="16" rx="4"/><rect x="86" y="28" width="60" height="16" rx="4"/><rect x="86" y="48" width="60" height="16" rx="4"/><rect x="158" y="28" width="60" height="16" rx="4"/></g><g fill="#00b3a4"><rect x="230" y="28" width="60" height="16" rx="4"/><rect x="230" y="48" width="60" height="16" rx="4"/><rect x="230" y="68" width="60" height="16" rx="4"/><rect x="230" y="88" width="60" height="16" rx="4"/></g><rect x="158" y="48" width="60" height="16" rx="4" fill="#0b5d80"/><path d="M74 56h10M146 56h10" stroke="#0b5d80" stroke-width="2.5"/><rect x="14" y="112" width="276" height="8" rx="4" fill="#e3eaed"/><rect x="14" y="112" width="186" height="8" rx="4" fill="#0b5d80"/></svg></div>
+      <div class="body"><span class="k">MURR · Excel/VBA automation</span><h3>WC Dashboards &amp; Trackers</h3>
+      <p>The macro-enabled workbook that runs Work Package tracking at MURR.</p>
+      <ul><li>Weekly WP status progression with T+1 and Awaiting views</li><li>Metrics dashboard for backlog and throughput</li><li>Automated Outlook meeting emails straight from the tracker</li></ul>
+      <div class="tags"><span>Excel VBA</span><span>Macros</span><span>Outlook automation</span><span>Maximo data</span></div></div>
+    </article>
+    <article class="pc" style="--c:var(--t)">
+      <div class="art"><svg viewBox="0 0 300 130" aria-hidden="true"><rect x="14" y="18" width="272" height="96" rx="8" fill="none" stroke="#e3eaed" stroke-width="2"/><g fill="#e3eaed"><rect x="28" y="30" width="40" height="70" rx="3"/><rect x="76" y="30" width="40" height="70" rx="3"/><rect x="184" y="30" width="40" height="70" rx="3"/><rect x="232" y="30" width="40" height="70" rx="3"/></g><path d="M48 108 C 92 122, 128 66, 150 68 S 210 106, 252 102" fill="none" stroke="#00b3a4" stroke-width="3" stroke-dasharray="6 5"/><circle cx="150" cy="68" r="7" fill="#00b3a4"/><rect x="126" y="32" width="48" height="20" rx="5" fill="#0c2430"/><text x="150" y="45" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter,sans-serif">dock</text></svg></div>
+      <div class="body"><span class="k">Rebundle Inc. · Simulation</span><h3>Warehouse flow redesign</h3>
+      <p>Simulation-led layout and inventory work in St. Louis.</p>
+      <ul><li>Simulated warehousing operations to cut handling downtime by 17%</li><li>Re-laid the floor in MS Visio and Power BI: 12% less movement time</li><li>Lean tools for inventory that cut WIP by 27%</li></ul>
+      <div class="tags"><span>Simulation</span><span>Power BI</span><span>MS Visio</span><span>Lean</span></div></div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.skills{background:color-mix(in srgb,var(--cob) 7%,var(--bg))}
+.sk{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 44px;margin-top:28px}
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px}
+.cat h3{font-size:16px;font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.cat h3 i{width:10px;height:10px;border-radius:3px;background:var(--c)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{background:var(--card);border:1.5px solid var(--rule);border-radius:99px;padding:7px 13px;min-height:38px;font-size:14px;font-weight:500}
+.chips button:hover{border-color:var(--c)}
+.chips button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.where{position:sticky;top:84px;align-self:start;background:var(--deep);color:#fff;border-radius:18px;padding:24px}
+.where .k{font-size:13px;color:#9aa2ad;font-weight:600}
+.where h3{font-size:28px;margin-top:6px}
+.where p{color:#c9ced6;font-size:15px;margin:10px 0 0}
+.where ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.where li{font-size:15px;border-left:4px solid var(--c);padding-left:12px}
+.where li b{display:block;font-size:13px;color:var(--c);font-weight:700}
+@media(max-width:860px){.sk{grid-template-columns:minmax(0,1fr)}.where{position:static;order:-1}}
+@media(max-width:560px){.cats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band skills" id="skills"><div class="wrap">
+  <h2>Skills, and where I used them</h2>
+  <p class="lede">Pick a skill to see the work behind it.</p>
+  <div class="sk">
+    <div class="cats" id="cats"></div>
+    <div class="where" id="where" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<style>
+.eg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:28px}
+.eg div{background:var(--card);border-radius:18px;padding:22px;border-top:6px solid var(--c)}
+.eg .k{font-size:13px;font-weight:600;color:var(--c)}
+.eg h3{font-size:22px;margin-top:6px}
+.eg p{margin:8px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:860px){.eg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="education"><div class="wrap">
+  <h2>Education and certifications</h2>
+  <div class="eg">
+    <div style="--c:var(--s)"><span class="k">2022 to 2024 · GPA 3.8</span><h3>M.S. Industrial Engineering</h3><p>University of Missouri. Supply chain management focus: operations research, simulation modeling, Python optimization, quality control, design of experiments.</p></div>
+    <div style="--c:var(--m)"><span class="k">2017 to 2021 · GPA 3.7</span><h3>B.E. Mechanical Engineering</h3><p>Symbiosis International University, India. Six Sigma and Total Quality Management focus.</p></div>
+    <div style="--c:var(--t)"><span class="k">Certified</span><h3>Lean Six Sigma Green Belt</h3><p>Plus Simulink with MATLAB.</p></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--o);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;right:-80px;top:-80px;width:340px;height:340px;border-radius:50%;background:rgba(255,255,255,.12)}
+.contact .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:end}
+.contact h2{font-size:clamp(32px,4.2vw,52px)}
+.contact p{margin:12px 0 0;max-width:52ch;font-size:17px}
+.cl{display:grid;gap:10px}
+.cl a,.cl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#fff;color:var(--deep);border:0;border-radius:12px;padding:14px 18px;min-height:52px;text-decoration:none;font-size:15px;font-weight:600;overflow-wrap:anywhere;text-align:left}
+.cl small{color:var(--o);white-space:nowrap;font-weight:700}
+footer{background:var(--deep);color:#9aa2ad;padding:20px max(5vw,16px);font-size:13px;text-align:center}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <div><h2>Let's make your operation run on time.</h2><p>Open to process engineering, industrial engineering, project management and supply chain roles: onsite, hybrid or remote.</p></div>
+  <div class="cl">
+    <button type="button" id="copy">parthjahagirdar57@gmail.com <small id="copyl">Copy email</small></button>
+    <a href="https://www.linkedin.com/in/parth-jahagirdar-134061183">linkedin.com/in/parth-jahagirdar <small>Open</small></a>
+  </div>
+</div></section>
+<footer>Parth Jahagirdar · Industrial Engineer · Columbia, Missouri</footer>
+
+<script>
+{
+const NOW=new Date();const NY=NOW.getFullYear()+NOW.getMonth()/12;
+const Y0=2017,Y1=Math.max(2027,Math.ceil(NY+.3));
+const ym=(y,m)=>y+(m-1)/12;
+const items=[
+ {id:"murr",c:"var(--o)",org:"University of Missouri Research Reactor",role:"Process Improvement Analyst",place:"Columbia, MO",s:ym(2025,1),e:null,dates:"Jan 2025 to present",short:"MURR",
+  pts:["Manage asset and work-order data in Maximo for <b>2,000+</b> assets across several facilities, lifting maintenance compliance by <b>15%</b>","Coordinate scheduling with <b>10+</b> teams (purchasing, production, quality), cutting scheduling conflicts by <b>20%</b>","Designed an automated scheduling system that reduced coordination time by <b>30%</b>","Analyzed maintenance and inventory data to shrink the work-order backlog by <b>12%</b>","Wrote standard work and guides, trained <b>50+</b> staff and raised ERP adoption to <b>95%</b>; system super user","Supported ERP upgrades that cut transaction processing time by <b>25%</b>"],
+  tags:["Maximo","Excel VBA","Python","Scheduling","Standard work","Training"]},
+ {id:"reb",c:"var(--t)",org:"Rebundle Inc.",role:"Supply Chain Consultant Intern",place:"St. Louis, MO",s:ym(2022,12),e:ym(2023,8),dates:"Dec 2022 to Aug 2023",short:"Rebundle",
+  pts:["Simulated warehousing operations, reducing material-handling downtime by <b>17%</b>","Applied Six Sigma and Lean to inventory, cutting WIP by <b>27%</b> and improving cycle-count accuracy and efficiency by <b>17%</b>","Re-laid the warehouse with MS Visio and Power BI: <b>12%</b> less material movement time","Built optimization-based material control, raising resource utilization by <b>23%</b>","Set KPIs for inventory accuracy, cycle counting and turns; introduced bar coding and RFID practices"],
+  tags:["Simulation","Lean","Six Sigma","Power BI","MS Visio","Optimization"]},
+ {id:"kw",c:"var(--m)",org:"Klassic Wheels Pvt. Ltd.",role:"Quality Engineer",place:"Ahmednagar, India",s:ym(2021,9),e:ym(2022,8),dates:"Sep 2021 to Aug 2022",short:"Klassic Wheels",
+  pts:["Ran <b>500</b> quality tests a month with a technician team on alloy batches","Kept ISO 9001 compliance through audits and training, improving efficiency by <b>12%</b>","Led automation of inspection: <b>30%</b> fewer manual hours, <b>10%</b> better defect detection","Built a CAPA system that cut recurring quality issues by <b>25%</b> in six months","Set quality benchmarks with R&amp;D and production, lowering non-conformance by <b>15%</b>"],
+  tags:["ISO 9001","CAPA","Root cause analysis","Quality control","Minitab"]},
+ {id:"kspg",c:"var(--s)",org:"KSPG Automotive India Pvt. Ltd.",role:"Continuous Improvement Intern",place:"Pune, India",s:ym(2019,5),e:ym(2019,8.6),dates:"May to Aug 2019",short:"KSPG",
+  pts:["Planned an MRO store installation: <b>25%</b> less downtime, <b>15%</b> faster production","Integrated SAP into the MRO store, reducing downtime a further <b>10%</b>","Led Lean initiatives that cut monthly waste by <b>19%</b>","Rolled out 5S on the shop floor for <b>20%</b> better workspace efficiency","Ran time-motion studies that reduced cycle time by <b>15%</b>"],
+  tags:["SAP","5S","Lean","Time-motion studies"]},
+ {id:"ms",edu:1,c:"var(--edu)",org:"University of Missouri",role:"M.S. Industrial Engineering",place:"Columbia, MO",s:ym(2022,8),e:ym(2024,7),dates:"Aug 2022 to Jul 2024",short:"M.S. IE, Mizzou",
+  pts:["Supply chain management focus, GPA <b>3.8</b>/4.0","Coursework: operations research, simulation modeling, Python optimization, quality control, design of experiments"],
+  tags:["Operations research","Simio","Pyomo","DOE"]},
+ {id:"be",edu:1,c:"var(--edu)",org:"Symbiosis International University",role:"B.E. Mechanical Engineering",place:"Maharashtra, India",s:ym(2017,8),e:ym(2021,5),dates:"Aug 2017 to May 2021",short:"B.E. Mechanical",
+  pts:["Six Sigma and Total Quality Management focus, GPA <b>3.7</b>/4.0"],
+  tags:["Six Sigma","TQM","AutoCAD","SolidWorks"]}
+];
+const byId=id=>items.find(x=>x.id===id);
+document.getElementById("legend").innerHTML=items.filter(i=>!i.edu).map(i=>`<span><i style="background:${i.c}"></i>${i.short}</span>`).join("")+`<span><i style="border:2px dashed var(--edu)"></i>Education</span>`;
+const gantt=document.getElementById("gantt"),detail=document.getElementById("detail");
+const pct=y=>((y-Y0)/(Y1-Y0)*100);
+let sel="murr";
+const drawG=()=>{
+  const narrow=gantt.clientWidth<520,lw=gantt.clientWidth-(gantt.clientWidth<700?0:230);
+  const yrs=[];for(let y=Y0;y<=Y1;y++)yrs.push(y);
+  gantt.style.setProperty("--yw",(100/(Y1-Y0))+"%");
+  let h='<div class="axis">'+yrs.filter((y,i)=>!narrow||i%2===0).map(y=>`<span style="left:${pct(y)}%">${narrow?"’"+String(y).slice(2):y}</span>`).join("")+'</div>';
+  h+=items.map(it=>{const e=it.e??NY,l=pct(it.s),w=Math.max(pct(e)-l,2.4);
+    return `<div class="row"><div class="nm">${it.role}<small>${it.org}</small></div><div class="lane"><button class="bar${it.edu?" edu":""}" data-id="${it.id}" aria-pressed="${it.id===sel}" style="--c:${it.c};left:${l}%;width:${w}%" title="${it.role}, ${it.dates}">${w/100*lw>it.short.length*7.5+26?it.short:""}</button></div></div>`}).join("");
+  h+=`<div class="today" style="left:calc(var(--lab) + (100% - var(--lab)) * ${pct(NY)/100})"><b>Today</b></div>`;
+  gantt.innerHTML=h;
+};
+const showD=id=>{sel=id;const it=byId(id);
+  gantt.querySelectorAll(".bar").forEach(b=>b.setAttribute("aria-pressed",b.dataset.id===id));
+  detail.style.setProperty("--c",it.edu?"var(--cob)":it.c);
+  detail.innerHTML=`<div><h3>${it.role}</h3><p class="org">${it.org}</p><p class="meta">${it.place} · ${it.dates}</p><div class="tags">${it.tags.map(t=>`<span>${t}</span>`).join("")}</div></div><ul>${it.pts.map(p=>`<li>${p}</li>`).join("")}</ul>`;
+};
+gantt.addEventListener("click",e=>{const b=e.target.closest(".bar");if(b)showD(b.dataset.id)});
+gantt.addEventListener("keydown",e=>{if(!["ArrowDown","ArrowUp","ArrowRight","ArrowLeft"].includes(e.key))return;e.preventDefault();
+  const i=items.findIndex(x=>x.id===sel),n=(i+(e.key==="ArrowDown"||e.key==="ArrowRight"?1:-1)+items.length)%items.length;
+  showD(items[n].id);gantt.querySelector(`[data-id="${items[n].id}"]`).focus()});
+const gro=new ResizeObserver(()=>{drawG();showD(sel)});gro.observe(gantt);
+
+const res=[
+ ["Coordination time on scheduling","murr",30,0],["Manual inspection hours","kw",30,0],["Work-in-process inventory","reb",27,0],["Downtime, MRO store installation","kspg",25,0],["Recurring quality issues (CAPA)","kw",25,0],["ERP transaction processing time","murr",25,0],["Resource utilization","reb",23,1],["Scheduling conflicts","murr",20,0],["Workspace efficiency (5S)","kspg",20,1],["Monthly waste","kspg",19,0],["Material-handling downtime","reb",17,0],["Maintenance compliance","murr",15,1],["Non-conformance rate","kw",15,0],["Cycle time","kspg",15,0],["Work-order backlog","murr",12,0],["Material movement time","reb",12,0]
+];
+const seg=document.getElementById("seg"),bars=document.getElementById("bars");
+const flt=[["all","All employers"],["murr","MURR"],["reb","Rebundle"],["kw","Klassic Wheels"],["kspg","KSPG"]];
+let f="all";
+const drawB=()=>{
+  seg.innerHTML=flt.map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${k===f}">${k==="all"?"":`<i style="--c:${byId(k).c}"></i>`}${l}</button>`).join("");
+  const list=res.filter(r=>f==="all"||r[1]===f);
+  bars.innerHTML=list.map(([t,o,v,up])=>{const it=byId(o);
+    return `<div class="br" style="--c:${it.c}"><div class="t">${t}<small>${it.short} · ${up?"increase":"reduction"}</small></div><div class="m"><i style="width:${v/30*100}%"></i></div><div class="v">${up?"+":"−"}${v}%</div></div>`}).join("");
+};
+seg.addEventListener("click",e=>{const b=e.target.closest("button");if(b){f=b.dataset.k;drawB()}});
+drawB();
+
+const cats=[
+ ["Lean and quality","var(--m)",["Lean Manufacturing","Six Sigma","5S","CAPA","Root Cause Analysis","FMEA","Value Stream Mapping","Kanban","Time-Motion Studies","ISO 9001","PDCA"]],
+ ["Supply chain","var(--t)",["Inventory Management","Warehouse Management","Cycle Counting","Supply Planning","Demand Forecasting","Supply Chain Optimization"]],
+ ["Planning and projects","var(--o)",["Scheduling","Project Management","Cross-Functional Coordination","Standard Work & Training"]],
+ ["Simulation and optimization","var(--cob)",["Simio","Python","Pyomo","MATLAB"]],
+ ["Analytics","var(--s)",["MS Excel (VBA, Macros)","Power BI","SQL","Tableau","Minitab","JMP","SAS","RStudio"]],
+ ["ERP and engineering","var(--m)",["Maximo","SAP","MS Visio","AutoCAD","SolidWorks","Ansys","PLC"]]
+];
+const use={
+ "Lean Manufacturing":[["reb","Lean tools for inventory cut WIP by 27%"],["kspg","Facility-wide Lean initiatives cut monthly waste by 19%"]],
+ "Six Sigma":[["reb","Six Sigma methods behind the 27% WIP reduction"],["be","Degree focus in Six Sigma and TQM; Lean Six Sigma Green Belt"]],
+ "5S":[["kspg","Shop-floor 5S: 20% better workspace efficiency"]],
+ "CAPA":[["kw","Built the CAPA system: 25% fewer recurring issues"]],
+ "Root Cause Analysis":[["kw","Root-cause work behind CAPA and non-conformance cuts"]],
+ "Time-Motion Studies":[["kspg","Time-motion studies cut cycle time by 15%"]],
+ "ISO 9001":[["kw","Kept ISO 9001 compliance through audits and training"]],
+ "Inventory Management":[["murr","Inventory and material control procedures at MURR"],["reb","Inventory KPIs for accuracy, counting and turns"]],
+ "Warehouse Management":[["reb","Warehouse layout and material handling redesign"]],
+ "Cycle Counting":[["reb","Cycle-count procedures and accuracy KPIs"]],
+ "Supply Chain Optimization":[["reb","Optimization algorithms for material control: +23% utilization"]],
+ "Scheduling":[["murr","Automated scheduling system: 30% less coordination time"],["murr","Built the Outage Planner and WC Dashboards & Trackers"]],
+ "Cross-Functional Coordination":[["murr","Scheduling across 10+ teams: 20% fewer conflicts"],["kw","Quality benchmarks with R&D and production"]],
+ "Standard Work & Training":[["murr","Trained 50+ staff, 95% ERP adoption"],["reb","Coached staff on material flow and systems"]],
+ "Project Management":[["kspg","Led planning for the MRO store installation"],["kw","Coordinated the inspection automation initiative"]],
+ "Simio":[["ms","Simulation modeling coursework"],["reb","Simulation of warehousing operations"]],
+ "Python":[["murr","Built the Outage Planner in Python/Streamlit"],["ms","Python optimization coursework"]],
+ "Pyomo":[["ms","Optimization modeling in Python"]],
+ "MS Excel (VBA, Macros)":[["murr","WC Dashboards & Trackers and the Excel Outage Planner"]],
+ "Power BI":[["reb","Warehouse layout analysis: 12% less movement time"]],
+ "Minitab":[["kw","Statistical quality control on alloy batches"]],
+ "Maximo":[["murr","Work orders for 2,000+ assets; system super user"]],
+ "SAP":[["kspg","SAP integration in the MRO store: 10% less downtime"]],
+ "MS Visio":[["reb","Warehouse layout redesign"]]
+};
+const esc=s=>s.replace(/&/g,"&amp;");
+const cEl=document.getElementById("cats"),wEl=document.getElementById("where");
+let sk="Scheduling";
+const drawS=()=>{
+  cEl.innerHTML=cats.map(([c,col,l])=>`<div class="cat" style="--c:${col}"><h3><i></i>${c}</h3><div class="chips">${l.map(s=>`<button type="button" data-s="${esc(s)}" aria-pressed="${s===sk}">${esc(s)}</button>`).join("")}</div></div>`).join("");
+  const u=use[sk],cat=cats.find(c=>c[2].includes(sk));
+  wEl.innerHTML=`<span class="k">${cat[0]}</span><h3>${esc(sk)}</h3>`+(u?`<ul>${u.map(([id,t])=>{const it=byId(id);return `<li style="--c:${it.edu?"var(--s)":it.c}"><b>${it.short}, ${it.dates}</b>${esc(t)}</li>`}).join("")}</ul>`:`<p>Part of my toolkit from coursework and day-to-day analysis. Happy to talk through how I'd apply it to your operation.</p>`);
+};
+cEl.addEventListener("click",e=>{const b=e.target.closest("button");if(b){sk=b.dataset.s;drawS()}});
+drawS();
+
+const cp=document.getElementById("copy"),cpl=document.getElementById("copyl");
+cp.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("parthjahagirdar57@gmail.com");cpl.textContent="Copied"}catch(err){cpl.textContent="Select to copy"}setTimeout(()=>cpl.textContent="Copy email",2000)});
+}
+</script>
+</body>
+</html>
