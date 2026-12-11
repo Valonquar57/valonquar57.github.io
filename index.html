@@ -306,7 +306,7 @@ const gantt=document.getElementById("gantt"),detail=document.getElementById("det
 const pct=y=>((y-Y0)/(Y1-Y0)*100);
 let sel="murr";
 const drawG=()=>{
-  const narrow=gantt.clientWidth<520,lw=gantt.clientWidth-(gantt.clientWidth<700?0:230);
+  const narrow=gantt.clientWidth<820,lw=gantt.clientWidth-(gantt.clientWidth<700?0:230);
   const yrs=[];for(let y=Y0;y<=Y1;y++)yrs.push(y);
   gantt.style.setProperty("--yw",(100/(Y1-Y0))+"%");
   let h='<div class="axis">'+yrs.filter((y,i)=>!narrow||i%2===0).map(y=>`<span style="left:${pct(y)}%">${narrow?"’"+String(y).slice(2):y}</span>`).join("")+'</div>';
